@@ -36,9 +36,6 @@ Focus: XSS, IDOR, Business Logic Flaws, API Security, LLM Red Teaming
 - [Sekta / Standoff365] OTP Bypass (CVSS 7.0+)
 - [McDonald's / Bugcrowd] HTML Injection (CVSS 5.5+) P3
 
-### Reporting & Methodology
-- Focus on dense, structured, and high-impact vulnerability reports with concrete PoCs.
-
 [TryHackMe Profile] https://tryhackme.com/p/gd3n
 ```
 ```
