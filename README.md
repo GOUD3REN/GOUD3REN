@@ -5,7 +5,7 @@
 Focus: XSS, IDOR, Business Logic Flaws, API Security, LLM Red Teaming
 
 ### Current Focus
-- Bug Bounty: YesWeHack, Intigriti, Bugex, Bugcrowd, HackerOne, BugPay.
+- Bug Bounty: All Platforms of Bug Bounty (web2 + web3 + android) [SmartContract]
 - LLM Security & AI Red Teaming (long-term)
 - Powerlifting + Technology + Digital Forensics 
 - Software Engineering -> Red Team Ops
