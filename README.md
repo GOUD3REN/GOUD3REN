@@ -6,6 +6,7 @@ Focus: Business Logic Flaws, API Security, LLM Red Teaming, CI/CD Supply Chain &
 
 ### Current Focus
 - Bug Bounty: All Platforms of Bug Bounty (web2 + web3 + android) [SmartContract]
+- Transition to Pentest
 - LLM Security & AI Red Teaming (long-term)
 - Powerlifting + Technology + Digital Forensics 
 - Software Engineering -> Red Team Ops
