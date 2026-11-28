@@ -1,5 +1,5 @@
 ```markdown
-## Offensive Security & Bug Bounty
+## Offensive Security Engineer Transitioning from elite bug bounty to structured penetration testing
 
 **Bug Bounty Researcher** | Top 1% TryHackMe | 25+ Validated Findings
 Focus: XSS, IDOR, Business Logic Flaws, API Security, LLM Red Teaming
