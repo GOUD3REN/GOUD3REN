@@ -2,7 +2,7 @@
 ## Offensive Security Engineer Transitioning from elite bug bounty to structured penetration testing
 
 **Bug Bounty Researcher** | Top 1% TryHackMe | 25+ Validated Findings
-Focus: XSS, IDOR, Business Logic Flaws, API Security, LLM Red Teaming
+Focus: Business Logic Flaws, API Security, LLM Red Teaming, CI/CD Supply Chain & Web3 Specialist.
 
 ### Current Focus
 - Bug Bounty: All Platforms of Bug Bounty (web2 + web3 + android) [SmartContract]
