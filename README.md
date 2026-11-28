@@ -11,8 +11,6 @@ Focus: Business Logic Flaws, API Security, LLM Red Teaming, CI/CD Supply Chain &
 - Software Engineering -> Red Team Ops
 
 ### Toolchain & Automation
-- Core: Caido, Burp Suite, Nuclei, Katana, jwt_tool
-- Recon & Scraping: Amass, brutespray, custom shell scripts for automated vulnerability testing (XSS, Open Redirect, Email Validation Bypass)
 - Custom Tools: 
     - **HackBot**: Local LLM-driven security agent (OpenCode/Armada-based) with GitHub Actions pipeline for continuous automated recon. Orchestrates dynamic exploitation via human-in-the-loop browser control (Interceptor + Caido MCP) to bypass anti-bot (Cloudflare/Akamai/DataDome), integrated with JS Scout, Mapap, ffuf, and a local SQLite triage DB with encrypted canonical exports (`age`).
   - GLITCHROT (Image Forensics)
