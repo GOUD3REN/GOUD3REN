@@ -1,41 +1,36 @@
 ```markdown
-## Offensive Security Engineer Transitioning from elite bug bounty to structured penetration testing
+# Offensive Security Engineer | CI/CD Supply Chain & Web3 Specialist
 
-**Bug Bounty Researcher** | Top 1% TryHackMe | 25+ Validated Findings
-Focus: Business Logic Flaws, API Security, LLM Red Teaming, CI/CD Supply Chain & Web3 Specialist.
+Evidence-led penetration testing, smart contract auditing, and complex business logic analysis. I specialize in uncovering scanner-resistant flaws and delivering reproducible, developer-ready remediation.
 
-### Current Focus
-- Bug Bounty: All Platforms of Bug Bounty (web2 + web3 + android) [SmartContract]
-- Transition to Pentest
-- LLM Security & AI Red Teaming (long-term)
-- Powerlifting + Technology + Digital Forensics 
-- Software Engineering -> Red Team Ops
+### Core Focus Areas
+- **Structured Penetration Testing:** Fixed-scope security assessments for fintech, crypto, and SaaS infrastructure.
+- **CI/CD & Supply Chain Security:** GitHub Actions trust boundaries, pipeline injection, and deployment security.
+- **Web3 & Smart Contract Auditing:** DeFi state machines, invariant violations, and mainnet-fork validation (Foundry).
+- **LLM Security & AI Red Teaming:** Adversarial testing of LLM-driven applications and autonomous agents (active research & long-term focus).
 
-### Toolchain & Automation
-- Custom Tools: 
-    - **HackBot**: Local LLM-driven security agent (OpenCode/Armada-based) with GitHub Actions pipeline for continuous automated recon. Orchestrates dynamic exploitation via human-in-the-loop browser control (Interceptor + Caido MCP) to bypass anti-bot (Cloudflare/Akamai/DataDome), integrated with JS Scout, Mapap, ffuf, and a local SQLite triage DB with encrypted canonical exports (`age`).
-  - GLITCHROT (Image Forensics)
+### Background & Methodology
+- **Software Engineering to Red Team Ops:** Leveraging a strong software development foundation to deconstruct complex systems, build custom tooling, and identify logic flaws at the code level.
+- **Digital Forensics:** Applying defensive tracing and artifact analysis to improve offensive operational security, exploit reliability, and evidence collection.
+- **Frameworks:** Creator of the 8-Layer Vulnerability Lifecycle and 5-Layer Business Logic Analysis frameworks for systematic, end-to-end impact demonstration.
 
-### My Frameworks
-- Bug Lifecycle Framework (8 layers): End-to-end methodology from passive recon to impact demonstration.
-- Business Logic Flaw Framework (5 layers): Systematic approach to uncovering complex logic flaws missed by automated scanners.
+### Toolchain & Custom Automation
+- **Core:** Caido, Burp Suite, Foundry, jwt_tool, Python, Go, Solidity.
+- **HackBot** — designed and built by GOUD3REN: local LLM security agent on OpenCode with custom agents/skills and a SQLite triage core. Its recon_high_end.sh pipeline feeds surgical, DB-first recon — not blind scans. The agent drives human-in-the-loop Caido/browser exploitation, forcing findings through adversarial refutation, evidence/sanitization gates and encrypted age memory.
+- **GLITCHROT:** Custom image forensics engine (FFT, ELA, PRNU, EXIF/C2PA metadata extraction).
 
-### Programming Languages
-- Python
-- C++
-- JavaScript
-- Go
+### Selected Technical Achievements
+*(Detailed, sanitized case studies and proof-of-concepts available under NDA)*
 
-### Best Findings
-- [Gojek / YWH] Business Logic Flaw (CVSS 8.5+)
-- [Octopus Deploy / Bugcrowd] Stored XSS via Markdown link-scheme injection (CVSS 8.0+) P2
-- [Rendez / YWH] Auth Bypass (CVSS 8.0+)
-- [Dock / BUGPAY] Config disclosure across 36+ subdomains (CVSS 7.5+)
-- [Content Square / YWH] Improper Access Control (CVSS 7.5+)
-- [Sekta / Standoff365] OTP Bypass (CVSS 7.0+)
-- [McDonald's / Bugcrowd] HTML Injection (CVSS 5.5+) P3
+- **CI/CD Supply Chain:** Discovered and proved a trust-boundary bypass in a major crypto platform's GitHub Actions, allowing unreviewed code execution with production signing secrets via expression injection.
+- **Web3 / DeFi:** Independently identified a critical state-machine flaw in a live stablecoin protocol, proving a zero-price collateral drain via short-lived position clones using mainnet fork validation (block 26365460).
+- **API & Authorization:** Uncovered complex BOLA and Auth Bypass chains in fintech and SaaS platforms (e.g., Octopus Deploy P2, Rendez, Gojek).
+- **Infrastructure:** Mapped and disclosed configuration exposures across 36+ subdomains for enterprise targets.
 
-[TryHackMe Profile] https://tryhackme.com/p/gd3n
+### Personal
+- **Discipline:** Powerlifting & Technology (continuous optimization of mind and machine).
+- **TryHackMe:** [Top 1% Profile](https://tryhackme.com/p/gd3n)
+- **Contact:** Open to structured pentest engagements, smart contract audits, and offensive security roles. Reach out via LinkedIn or email.
 ```
 ```
 ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡿⣿⣿⢟⢡⣿⣿⣿⣿⠶⡙⣿⡿⣿⣯⢛⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿
