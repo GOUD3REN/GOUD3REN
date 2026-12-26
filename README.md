@@ -17,6 +17,8 @@ Evidence-led penetration testing, smart contract auditing, and complex business 
 ### Toolchain & Custom Automation
 - **Core:** C++, Foundry, Python, Go, Solidity, JS
 - **HackBot** — designed and built by GOUD3REN: local LLM security agent on OpenCode with custom agents/skills and a SQLite triage core. Its recon_high_end.sh pipeline feeds surgical, DB-first recon — not blind scans. The agent drives human-in-the-loop Caido/browser exploitation, forcing findings through adversarial refutation, evidence/sanitization gates and encrypted age memory.
+
+### Creator of GLITCHROT
 - **GLITCHROT:** Custom image forensics engine (FFT, ELA, PRNU, EXIF/C2PA metadata extraction).
 
 ### Selected Technical Achievements
